@@ -844,14 +844,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.68846154, g: 0.733605, b: 0.74213827, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3631212580781747591, guid: 0294b13628ff5ac44b7ca7b9e45e8e1d, type: 3}
+  m_Sprite: {fileID: -2657302339506413378, guid: ce48798fca14fdc4b848ae92dd175c1c, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1517,7 +1517,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.000073206, y: -0.000019073}
+  m_AnchoredPosition: {x: 0.000073206, y: -28}
   m_SizeDelta: {x: 550.3717, y: 167.1112}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &96477548
@@ -1993,7 +1993,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.000011921, y: 20}
+  m_AnchoredPosition: {x: -0.000011921, y: -37}
   m_SizeDelta: {x: 550.3717, y: 167.1112}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &139934648
@@ -2416,7 +2416,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 34.126953, y: -22.706665}
+  m_AnchoredPosition: {x: 34.126953, y: -82}
   m_SizeDelta: {x: 326.592, y: 44.397}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &198883918
@@ -2448,8 +2448,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -3329,7 +3329,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 52, y: -27}
+  m_AnchoredPosition: {x: 52, y: -60}
   m_SizeDelta: {x: 212.886, y: 44.397}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &264593818
@@ -3361,8 +3361,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -5011,14 +5011,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.68846154, g: 0.733605, b: 0.74213827, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3631212580781747591, guid: 0294b13628ff5ac44b7ca7b9e45e8e1d, type: 3}
+  m_Sprite: {fileID: -2657302339506413378, guid: ce48798fca14fdc4b848ae92dd175c1c, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -6554,14 +6554,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.68846154, g: 0.733605, b: 0.74213827, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3631212580781747591, guid: 0294b13628ff5ac44b7ca7b9e45e8e1d, type: 3}
+  m_Sprite: {fileID: -2657302339506413378, guid: ce48798fca14fdc4b848ae92dd175c1c, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -7494,7 +7494,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 56, y: -26}
+  m_AnchoredPosition: {x: 56, y: -59}
   m_SizeDelta: {x: 291.243, y: 44.397}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &565008877
@@ -7526,8 +7526,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -8259,9 +8259,9 @@ RectTransform:
   - {fileID: 1878202438}
   m_Father: {fileID: 1059069937}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 144.22958, y: -35.350574}
   m_SizeDelta: {x: 468.8479, y: 61.8766}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!114 &632245133
@@ -9162,8 +9162,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.00012779, y: -49}
-  m_SizeDelta: {x: 254.5148, y: 167.1112}
+  m_AnchoredPosition: {x: -0.00012779, y: -73.522}
+  m_SizeDelta: {x: 254.515, y: 144.224}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &731636084
 MonoBehaviour:
@@ -9750,7 +9750,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 56, y: -27}
+  m_AnchoredPosition: {x: 56, y: -60}
   m_SizeDelta: {x: 228.8152, y: 44.397003}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &780230520
@@ -9782,8 +9782,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -11876,9 +11876,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1059069937}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 60.294907, y: -27.616}
   m_SizeDelta: {x: 20.3287, y: 19.2299}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &992649161
@@ -12677,7 +12677,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1059069936}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 30649d3a9faa99c48a7b1166b86bf2a0, type: 3}
   m_Name: 
@@ -14722,14 +14722,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.68846154, g: 0.733605, b: 0.74213827, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3631212580781747591, guid: 0294b13628ff5ac44b7ca7b9e45e8e1d, type: 3}
+  m_Sprite: {fileID: -2657302339506413378, guid: ce48798fca14fdc4b848ae92dd175c1c, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -14918,7 +14918,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 34.126953, y: -150}
+  m_AnchoredPosition: {x: 34.126953, y: -209.29333}
   m_SizeDelta: {x: 551.992, y: 130.693}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1274272773
@@ -14950,8 +14950,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -17227,9 +17227,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1059069937}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 218.19032, y: -27.616}
   m_SizeDelta: {x: 20.7095, y: 19.5901}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1460207852
@@ -21275,8 +21275,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.00012589, y: -54}
-  m_SizeDelta: {x: 254.5148, y: 167.1112}
+  m_AnchoredPosition: {x: -0.00012589, y: -75.018}
+  m_SizeDelta: {x: 254.515, y: 144.224}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1893172220
 MonoBehaviour:
@@ -23154,7 +23154,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 45.3208, y: -20}
+  m_AnchoredPosition: {x: 62, y: -60}
   m_SizeDelta: {x: 342.192, y: 58.684}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &2005704986
@@ -23186,8 +23186,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -25532,7 +25532,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3631212580781747591, guid: 0294b13628ff5ac44b7ca7b9e45e8e1d, type: 3}
+  m_Sprite: {fileID: -2657302339506413378, guid: ce48798fca14fdc4b848ae92dd175c1c, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -25919,11 +25919,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6486838112521309025, guid: 24c0ed3d784285c4c8f21732695b0a2c, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 45.3208
+      value: 62
       objectReference: {fileID: 0}
     - target: {fileID: 6486838112521309025, guid: 24c0ed3d784285c4c8f21732695b0a2c, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -514
+      value: -540
       objectReference: {fileID: 0}
     - target: {fileID: 6486838112521309025, guid: 24c0ed3d784285c4c8f21732695b0a2c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
